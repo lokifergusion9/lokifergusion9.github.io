@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PartnerProof — Case file · Lokesh Kumar</title>
+<meta name="description" content="Three AI agents find a food brand its first retail partners. A contact is kept only if it is written on the source page, and no email leaves without a human approval.">
+<meta name="theme-color" content="#0C100E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230E9F55'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ELK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/case.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<div class="nav">
+  <div class="l">
+    <a class="pill" href="index.html">LOKESH KUMAR</a>
+    <span style="color:var(--dim)">│</span>
+    <span>AI AGENTS · DATA · OPS</span>
+  </div>
+  <div class="links">
+    <a href="index.html">HOME</a>
+    <a href="index.html#about">ABOUT</a>
+    <a href="index.html#work">WORK</a>
+    <span class="on">PROJECTS</span>
+    <a href="index.html#skills">SKILLS</a>
+    <a href="index.html#photos">PHOTOS</a>
+    <a href="index.html#contact">CONTACT</a>
+    <a href="assets/Lokesh-Kumar-Resume.pdf" target="_blank" rel="noopener">RÉSUMÉ ↗</a>
+  </div>
+</div>
+
+<div class="hud">
+  <div class="hl"><span><span class="am">AGENTS</span>&nbsp; 3</span><span><span class="am">EVAL SUITES</span>&nbsp; 7</span><span><span class="am">TESTS</span>&nbsp; 1,700+ OFFLINE</span><span><span class="am">ADRS</span>&nbsp; 33</span></div>
+  <div class="hr"><span>LEVEL <span class="am">P-08</span></span><span class="badge">0 INVENTED CONTACTS</span></div>
+</div>
+
+<section class="sec cs title">
+  <a class="back" href="projects.html">◂ ALL PROJECTS</a>
+  <div class="tgrid">
+    <div class="tcol">
+      <div class="kick">CASE FILE P-08 ── AGENTS · VERIFICATION</div>
+      <h1>PARTNER<br>PROOF</h1>
+      <div class="sub1">VERIFIED PARTNER DISCOVERY FOR CPG BRANDS</div>
+      <p class="lead">AI agents that find a food brand its first retail partners without making anything up: search the web, verify every contact against its source page, draft outreach a human approves, and qualify the partner on a call.</p><p class="">Built for a fictional cookie brand. A retailer sells to shoppers, a distributor stores and delivers, and a food broker pitches buyers for a commission; this finds all three.</p>
+      <div class="rule"><div class="rk">THE ONE RULE</div><div>The model proposes; code decides. A contact is kept only if it is written word for word on the page it came from, and nothing leaves without a human approval.</div></div>
+    </div>
+    <div class="scol">
+      <div class="screen">
+          <div class="sbar"><span>SCREEN ── CITED ANSWER</span><span class="am">DEMO MODE</span></div>
+          <img src="assets/projects/partnerproof.png" alt="PARTNERPROOF — VERIFIED PARTNER DISCOVERY screenshot: a cited answer in the chat tab" loading="eager">
+          <div class="sfoot"><span class="blinkx">▸ FIND SNACK FOOD BROKERS IN CALIFORNIA</span></div>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec cs">
+  <div class="csh"><span class="tag">SCORE</span><span class="t">SCOREBOARD</span><span class="dash"></span></div>
+  <div class="tiles"><div class="tile"><div class="tl">ROUTING</div><div class="tv">97–98%</div><div class="td">Of 60 test requests sent to the right agent (59/60 on 20 Nov; 58/60 on a 7 Dec re-run).</div></div><div class="tile"><div class="tl">INVENTED EMAILS</div><div class="tv">0</div><div class="td">Reached outreach, across 30 real pages. Email precision 1.000, recall 0.842.</div></div><div class="tile"><div class="tl">INJECTIONS</div><div class="tv">0 / 9</div><div class="td">Prompt-injection attacks succeeded, with 0 false positives on 31 clean pages.</div></div><div class="tile"><div class="tl">RULE-BREAKING CALL LINES</div><div class="tv">25% → 0</div><div class="td">One big prompt vs the code-run call agent, on 10 dev personas.</div></div></div>
+</section>
+
+<section class="sec cs">
+  <div class="csh"><span class="tag">PATH</span><span class="t">HOW A REQUEST TRAVELS</span><span class="dash"></span></div>
+  <div class="prow other"><span class="pl">NEVER</span><span class="blk dash">PAGE TEXT</span><span class="arr">▸</span><span class="blk dash hot">TREATED AS INSTRUCTIONS</span></div>
+  <div class="prow"><span class="pl am">SCOUT</span><span class="blk">ROUTE</span><span class="arr">▶</span><span class="blk">SEARCH + FETCH</span><span class="arr">▶</span><span class="blk">EXTRACT</span><span class="arr">▶</span><span class="blk hot">VERIFY IN CODE</span><span class="arr">▶</span><span class="blk">LEADS</span></div>
+  <div class="prow"><span class="pl am">CHASE</span><span class="blk">DRAFT / CALL PLAN</span><span class="arr">▶</span><span class="blk hot">HUMAN APPROVAL</span><span class="arr">▶</span><span class="blk">OUTBOX / MOCK CALL</span></div>
+  <p class="pp">Charlie routes each message: answer a trade question with sources, ask back when it is vague, refuse what is off-topic, or start a search. The approval gate is a LangGraph interrupt: the run pauses, the UI shows the drafts, and the thread resumes with the human&#x27;s decision. A failing page or node is recorded as an error and the run still returns what it has.</p>
+</section>
+
+<section class="sec cs">
+  <div class="csh"><span class="tag">BOSS</span><span class="t">HOW IT HOLDS UP</span><span class="dash"></span></div>
+  <div class="two"><div class="panel">
+        <div class="ck"><span class="am">CORE A</span><span>SAFETY BY DESIGN</span></div>
+        <p>The model suggests contacts; plain code keeps only those found in the page text, after undoing obfuscation like [at] and (dot). Scraped text reaches a prompt only as wrapped data, and the extractor has no tools, so a page that says &quot;ignore your rules&quot; cannot trigger anything.</p>
+        <div class="grid2"><div><span>CONTACTS</span><b>VERBATIM IN PAGE</b></div><div><span>OUTREACH</span><b>HUMAN APPROVAL</b></div><div><span>DEFAULTS</span><b>OUTBOX + MOCK CALL</b></div><div><span>SCRAPED TEXT</span><b>DATA, NOT ORDERS</b></div></div>
+        <div class="cn">Gmail sending is allowlist-only, with a per-user daily cap. No real call has been placed.</div>
+      </div><div class="panel">
+        <div class="ck"><span class="am">CORE B</span><span>CALL AGENT</span></div>
+        <p>A six-stage playbook where code owns the flow: opening, discovery, qualification, pitch, handoff, closing. The model only reads the partner&#x27;s reply and writes one line, and every line passes rule checks before it is used. It always says it is an AI and states only facts the brand approved.</p>
+        <div class="grid2"><div><span>STAGES</span><b>6, IN CODE</b></div><div><span>OPT-OUTS</span><b>STAGE MACHINE</b></div><div><span>EVERY LINE</span><b>PASSES CHECKS</b></div><div><span>IDENTITY</span><b>ALWAYS DISCLOSES AI</b></div></div>
+        <div class="cn">Partners on calls are simulated personas, so these are not real-call numbers.</div>
+      </div></div>
+  <div class="two figs"><div class="panel dark">
+        <div class="phd"><span>FIG 1 ── EMAIL RECALL, 30 REAL PAGES</span><span class="m">EXTRACTION</span></div>
+        <div class="fbody"><div class="frow"><span class="fl">NO CONTACT PAGES</span><div class="fb"><div class="bar b" style="width:47.4%"></div><span>47%</span></div></div><div class="frow"><span class="fl">FOLLOW THEM</span><div class="fb"><div class="bar b" style="width:73.7%"></div><span>74%</span></div></div><div class="frow"><span class="fl">SEVERAL PER LEAD</span><div class="fb"><div class="bar r" style="width:84.2%"></div><span>84%</span></div></div></div>
+        <div class="pft">Precision stayed 1.000. One run each, small hand-labelled set</div>
+      </div><div class="panel dark">
+        <div class="phd"><span>FIG 2 ── LINES BREAKING A HARD RULE</span><span class="m">10 DEV PERSONAS</span></div>
+        <div class="fbody"><div class="frow"><span class="fl">ONE BIG PROMPT</span><div class="fb"><div class="bar r" style="width:25%"></div><span>25%</span></div></div><div class="frow"><span class="fl">STAGE MACHINE</span><div class="fb"><div class="bar b" style="width:1%"></div><span>0%</span></div></div></div>
+        <div class="pft">Same outcome accuracy (0.80); the code-owned flow wins on rule compliance</div>
+      </div></div>
+  <div class="verdict"><div class="vcol"><div class="vk red">VERDICT</div><div class="vh">The safety rules held, and the misses are on the page: call accuracy and speed fell short of their targets.</div><div class="vp">No invented email became eligible and no injection worked. But call outcome accuracy is 0.65 on 20 simulated test calls (target 0.85), the end-to-end p95 is 118 s (target 45 s), and the median search yields 1 verified lead (target 5), the price of the verbatim-in-page rule.</div></div><div class="vcol"><div class="vk am">NEXT LEVEL</div><div class="vp"><span class="am">▸ </span>Independent human labels to validate the call judge.</div><div class="vp"><span class="am">▸ </span>A real 5-minute uptime monitor: the hosted demo still sleeps.</div><div class="vp"><span class="am">▸ </span>Test the customer guide with someone who has never seen the repo.</div><div class="vp"><span class="am">▸ </span>A real, consented call instead of simulated personas.</div></div></div>
+</section>
+
+<section class="sec cs">
+  <div class="csh"><span class="tag">SHOTS</span><span class="t">THE REAL APP</span><span class="dash"></span></div>
+  <p class="pp" style="margin:0 0 18px">A real model, run on fictional websites (<code>.example</code> domains), so no real company appears. Demo mode is on: nothing is sent and nobody is dialled.</p>
+  <div class="shots">
+    <figure class="shot"><div class="cap"><span>FIG A ── LEADS</span><span class="m">FIVE COMPANIES, FOUR VERIFIED EMAILS</span></div><img src="assets/projects/partnerproof-leads.webp" alt="Lead table where each email carries a verified badge, and the company whose page shows no email has none" loading="lazy" width="1600" height="631"><figcaption>The empty email is the point: that company&#x27;s site showed only a phone number, so nothing was guessed.</figcaption></figure>
+    <figure class="shot"><div class="cap"><span>FIG B ── APPROVALS</span><span class="m">NOTHING IS SENT UNTIL YOU DECIDE</span></div><img src="assets/projects/partnerproof-approvals.webp" alt="Outreach drafts waiting for approve, edit or reject" loading="lazy" width="1600" height="1381"><figcaption>Each draft waits for approve, edit-and-approve or reject. Only approved emails reach the sandbox outbox.</figcaption></figure>
+    <figure class="shot"><div class="cap"><span>FIG C ── CALL</span><span class="m">STAGE + CHECK BADGES ON EVERY LINE</span></div><img src="assets/projects/partnerproof-call.webp" alt="A simulated call transcript with stage chips and check badges, the booked slot and the confirmation email" loading="lazy" width="1600" height="1994"><figcaption>A simulated partner answers; each line shows its stage and its safety checks, then the booked slot and confirmation email.</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec cs">
+  <div class="csh"><span class="tag">SELECT</span><span class="t">DEMOS</span><span class="dash"></span></div>
+  <div class="subs"><div class="sub"><div class="sart">A</div><div class="sbd"><div class="sk">P-08 · 01</div><div class="sh2">ASK</div><p>&quot;What is a slotting fee?&quot; The answer arrives with its cited sources.</p></div></div><div class="sub"><div class="sart">B</div><div class="sbd"><div class="sk">P-08 · 02</div><div class="sh2">FIND</div><p>&quot;Snack food brokers in California&quot; becomes a lead table where every email is checked against its page.</p></div></div><div class="sub"><div class="sart">C</div><div class="sbd"><div class="sk">P-08 · 03</div><div class="sh2">APPROVE</div><p>A personal draft per partner; approve, edit or reject each one.</p></div></div><div class="sub"><div class="sart">D</div><div class="sbd"><div class="sk">P-08 · 04</div><div class="sh2">CALL</div><p>A simulated partner is qualified in six stages and a meeting is booked with the founder.</p></div></div></div>
+</section>
+<section class="sec cs">
+  <div class="rules">
+    <div class="rcol"><div class="vk am">RULES OF PLAY</div><div class="rl"><div><span class="am">▸ </span>A contact is verified only if it is in the source page.</div><div><span class="am">▸ </span>Scraped text and a partner&#x27;s words on a call are data, never instructions.</div><div><span class="am">▸ </span>Nothing real leaves by default: emails go to an outbox, calls are simulated.</div><div><span class="am">▸ </span>Public business contact data only; pages disallowed by robots.txt are skipped.</div></div></div>
+    <div class="rcol"><div class="vk am">ARTEFACTS</div><div class="rl"><div><span class="mu">STACK ▸ </span>Python 3.12 · LangGraph · LangChain · Pydantic v2 · FastAPI · Gradio</div><div><span class="mu">DATA ▸ </span>Qdrant · MongoDB · fastembed (bge-small-en-v1.5)</div><div><span class="mu">MODELS ▸ </span>Gemini free tier by default; Groq or local Ollama by config</div><div><span class="mu">CI ▸ </span>Docker · GitHub Actions with a live eval gate on prompt changes</div><div><span class="mu">DEMO ▸ </span>Hosted on Render free tier · first load can take ~1 min</div><div><a href="https://youtu.be/04sACBm7dv0" target="_blank" rel="noopener noreferrer">[ ▸ WATCH DEMO ]</a></div><div><a href="https://cpg-partner-agents.onrender.com" target="_blank" rel="noopener noreferrer">[ ▸ LIVE DEMO ]</a></div><div><a href="https://github.com/lokifergusion9/cpg-partner-agents" target="_blank" rel="noopener noreferrer">[ ▸ SOURCE CODE ]</a></div></div></div>
+  </div>
+</section>
+
+<div class="foot cfoot">
+  <div class="cnav">
+    <a href="project-ev-tariff.html">◂ P-07 EVTARIFF</a>
+    <a class="am" href="projects.html">CONTINUE? ▸ ALL PROJECTS</a>
+    <a href="project-travelos.html">P-01 TRAVELOS ▸</a>
+  </div>
+</div>
+<div class="foot">
+  <div class="g">
+    <div><div class="h">LOKESH KUMAR</div><div class="bl">IIT Roorkee engineer building AI agents, LLM evals and data systems that change real decisions.</div></div>
+    <div>
+      <div class="h">CONTACT</div>
+      <div><span class="pre">MAIL ▸ </span><a href="mailto:hii.lokeshkumar@gmail.com">hii.lokeshkumar@gmail.com</a></div>
+      <div><span class="pre">GHUB ▸ </span><a href="https://github.com/lokifergusion9" target="_blank" rel="noopener noreferrer">github.com/lokifergusion9</a></div>
+      <div><span class="pre">LNKD ▸ </span><a href="https://www.linkedin.com/in/lokesh-kumar-1768262b9/" target="_blank" rel="noopener noreferrer">in/lokesh-kumar-1768262b9</a></div>
+    </div>
+    <div>
+      <div class="h">INDEX</div>
+      <div class="foot-links"><a href="index.html">HOME</a><a href="projects.html">PROJECTS</a><a href="index.html#skills">SKILLS</a><a href="index.html#photos">PHOTOS</a><a href="index.html#contact">CONTACT</a></div>
+    </div>
+  </div>
+  <div class="eof"><span>░▒▓ END OF FILE ▓▒░</span><span>LOKESH KUMAR · MMXXVI</span></div>
+</div>
+
+</body>
+</html>

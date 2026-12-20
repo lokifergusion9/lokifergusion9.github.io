@@ -130,3 +130,8 @@ html[data-theme] .mile.clear .mh{color:var(--accent)}
 /* plate photo: full colour, cropped to the sign + full body */
 .plate .art .crop{width:100%;max-width:340px;aspect-ratio:4/5;overflow:hidden;border:1px solid var(--frame)}
 html .plate .art .crop img,html[data-theme] .plate .art .crop img{display:block;position:relative;width:146.3%;max-width:none;height:auto;aspect-ratio:auto;margin:-54.9% 0 0 -12.2%;object-fit:fill;filter:none;mix-blend-mode:normal;border:0}
+/* PartnerProof screenshots: follow the theme like .screen does */
+html[data-theme] .shot{border-color:var(--accent);box-shadow:6px 6px 0 color-mix(in srgb,var(--accent) 35%,transparent);background:var(--panel)}
+html[data-theme] .shot .cap{background:var(--panel);color:var(--ink);border-bottom:2px solid var(--accent)}
+html[data-theme] .shot .cap .m{color:var(--accent)}
+html[data-theme] .shot figcaption{background:var(--panel);border-top-color:var(--accent);color:var(--body)}
